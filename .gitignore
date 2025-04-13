@@ -1,0 +1,8 @@
+# Maven build files
+target/
+
+# Java compiled files
+*.class
+
+# Firebase credentials
+*firebase*.json
